@@ -4,20 +4,20 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: " ternal Client Project Dashboard (Full-StackIn)",
-      description: "Next.js, TypeScript, Node.js, Express, PostgreSQL, JWT Engineered a full-stack internal tool for Trangla to track project milestones, billable hours, and invoice statuses.",
+      title: " E-Commerce Platform ",
+      description: "Developed a full-stack e-commerce platform supporting product browsing, cart management, user authentication, inventory controls, and admin operations.",
       image: "/src/components/image.png",
-      technologies: ["Next.js", "TypeScript", "Node.js", "Express", "PostgreSQL", "JWT"],
+      technologies: ["React.js", , "Node.js", "REST API", "Supabase", "JWT"],
       category: "Full-Stack",
       // github: "#",
       // live: "#"
     },
     {
       id: 2,
-      title: "Client Management Portal (Internal Tool)",
+      title: "Service Booking System",
       description: "Productivity application with real-time updates, team collaboration, and project tracking features.",
       image: "/src/components/projuct2.png", 
-      technologies: ["Vue.js", "Firebase", "SCSS", "PWA"],
+      technologies: ["React", "Firebase", "Shadcn/UI", " react-hook-form"],
       category: "Frontend",
       // github: "#",
       // live: "#"
@@ -30,7 +30,7 @@ const Projects = () => {
       technologies: ["Node.js", "Express", "PostgreSQL", "JWT", "Swagger"],
       category: "Backend", 
       // github: "#",
-      // live: "#"
+      live: "https://srkmart.vercel.app/"
     }
   ];
 
